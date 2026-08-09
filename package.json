@@ -1,0 +1,50 @@
+{
+  "name": "pg-migration-risk",
+  "version": "0.1.0",
+  "description": "CLI that analyzes Postgres migration SQL and reports lock/downtime risk",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "pg-migration-risk": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "check": "npm run build && node dist/cli.js check",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leon-pixel/pg-migration-risk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leon-pixel/pg-migration-risk/issues"
+  },
+  "homepage": "https://github.com/leon-pixel/pg-migration-risk#readme",
+  "keywords": [
+    "postgres",
+    "postgresql",
+    "migrations",
+    "cli",
+    "devtools"
+  ],
+  "author": "leon-pixel",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "dependencies": {
+    "commander": "^15.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}
